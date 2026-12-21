@@ -1,0 +1,26 @@
+# Credenciales
+.env
+.env.*
+*.token
+secrets*
+
+# Datos grandes (almacenados en Databricks)
+raw/
+*.csv.gz
+*.jsonl.gz
+*.parquet
+
+# Archivos de referencia del repositorio
+!muestras/*.csv.gz
+!muestras/*.jsonl.gz
+!muestras/*.parquet
+
+# Sistema y archivos temporales
+.DS_Store
+Thumbs.db
+__pycache__/
+.ipynb_checkpoints/
+
+# Configuracion de Databricks
+.databricks/*
+!.databricks/commit_outputs
