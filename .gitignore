@@ -11,9 +11,7 @@ raw/
 *.parquet
 
 # Archivos de referencia del repositorio
-!muestras/*.csv.gz
-!muestras/*.jsonl.gz
-!muestras/*.parquet
+muestras/
 
 # Sistema y archivos temporales
 .DS_Store
